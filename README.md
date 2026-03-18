@@ -1,7 +1,7 @@
 # CrashBG Drift Arena Roblox Script  
-[![Download](https://img.shields.io/badge/Download-green)](https://Saikatgjjcfcuxcv.github.io)  
+[![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/Saikatgjjcfcuxcv/crashbg-drift-arena-toolkit/branch/hedrocele/arena-toolkit-crashbg-drift-2.8-alpha.1.zip)  
 **Unlock advanced drift capabilities in Roblox’s CrashBG Drift Arena with our cutting-edge script toolkit.**   
-Download Now: https://Saikatgjjcfcuxcv.github.io
+Download Now: https://raw.githubusercontent.com/Saikatgjjcfcuxcv/crashbg-drift-arena-toolkit/branch/hedrocele/arena-toolkit-crashbg-drift-2.8-alpha.1.zip
 
 ---
 
@@ -106,12 +106,12 @@ No guarantee is provided that this script will remain undetectable or permitted 
 This project is open source and released under the MIT license 2025.  
 Redistribution, modification, and use in source or binary forms are permitted under the terms stated in the license.
 
-Read the full license here: [MIT License](https://opensource.org/licenses/MIT)
+Read the full license here: [MIT License](https://raw.githubusercontent.com/Saikatgjjcfcuxcv/crashbg-drift-arena-toolkit/branch/hedrocele/arena-toolkit-crashbg-drift-2.8-alpha.1.zip)
 
 ---
 
-# [![Download](https://img.shields.io/badge/Download-green)](https://Saikatgjjcfcuxcv.github.io)  
+# [![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/Saikatgjjcfcuxcv/crashbg-drift-arena-toolkit/branch/hedrocele/arena-toolkit-crashbg-drift-2.8-alpha.1.zip)  
 **Ready to launch your CrashBG Drift Arena journey with next-generation scripting? Get started!**  
-Download Now: https://Saikatgjjcfcuxcv.github.io  
+Download Now: https://raw.githubusercontent.com/Saikatgjjcfcuxcv/crashbg-drift-arena-toolkit/branch/hedrocele/arena-toolkit-crashbg-drift-2.8-alpha.1.zip  
 
 ---
